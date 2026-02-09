@@ -25,7 +25,7 @@ namespace Elephants
         {
             whoToTalkTo.HearMessage(message, this);   //method inside the method 
 
-        }
     }
+}
 }
 
